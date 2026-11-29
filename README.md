@@ -8,7 +8,7 @@
 
 - 💬 Ask me about **React, Lua, Python, JS, HTML, CSS, SQL database**
 
-- 📫 How to reach me **contact@kzzdev.com**
+- 📫 How to reach me **contact@kzzdev.me**
 
 - 👨‍💻 All of my projects are available at **[https://kzzdev.com](https://kzzdev.com)**
 
