@@ -12,7 +12,7 @@
 
 - 👨‍💻 All of my projects are available at **[https://kzzdev.com](https://kzzdev.com)**
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Connect with me :</h3>
 <p align="left">
 <a href="https://github.com/KZZ212" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="KZZ212" height="30" width="40" /></a>
 <a href="https://twitter.com/w3bkzz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="w3bkzz" height="30" width="40" /></a>
